@@ -83,11 +83,47 @@ flowchart LR
 - **Exportar**: Excel, CSV, Parquet, JSON y DSX, de una tabla o de todo el modelo.
 - **Temas** día y noche y guía de inicio integrada.
 
+## Casos de uso
+
+| Área | Ejemplo |
+|---|---|
+| **Retail y farmacias** | Ventas por tienda, producto y mes: un clic en una región muestra qué tiendas y productos le corresponden. |
+| **Finanzas** | Cartera y morosidad cruzando clientes, créditos y pagos de varias tablas a la vez. |
+| **Operaciones** | Inventario y pedidos de varias fuentes en un solo modelo, con lo que falta resaltado en gris. |
+| **Auditoría** | Encontrar en segundos registros sin relación: clientes sin pedidos, productos sin ventas. |
+
+## Para técnicos y no técnicos
+
+| Si eres… | Lo que usas |
+|---|---|
+| **Usuario de negocio** | Clics en listas y gráficos, marcadores, exportar a Excel. Sin código. |
+| **Analista** | Varias hojas, tablas cruzadas, indicadores, variables y el Mapa de tablas. |
+| **Científico de datos** | Script SQL, datos enormes en .dsx, exportar a Parquet y el servidor MCP para tus agentes. |
+
+## Arquitectura (resumen)
+
+| Componente | Rol |
+|---|---|
+| **Aplicación** | Escritorio en Rust: hojas, objetos, selección y presentación. |
+| **Motor** | Tablas en memoria por columnas; cada clic recalcula al instante qué valores siguen relacionados. |
+| **Formato .dsx** | Carpeta en columnas para miles de millones de filas, leída directo de disco. |
+| **Asistente** | Ollama local o un proveedor en la nube que el usuario elige; cliente y servidor MCP. |
+| **Documento .dse** | Un solo archivo con el script, las hojas y las selecciones, fácil de compartir. |
+
 ## Requisitos
 
 - Windows 10 u 11, 64 bits.
 - Se instala desde el **lanzador DataSquad** ([descargar](https://datasquad.pages.dev/suite/)).
 - Opcional: [Ollama](https://ollama.com) para el asistente IA gratis y local.
+
+## Hoja de ruta
+
+| Etapa | Contenido | Estado |
+|---|---|---|
+| Exploración | Listas, gráficos, tablas, indicadores, marcadores y varias hojas | ✅ Entregado |
+| Datos | Extraer Datos, bases SQL, web, FTP y relaciones arrastrando | ✅ Entregado |
+| Datos enormes | Formato .dsx y exportación a Excel, CSV, Parquet, JSON y DSX | ✅ Entregado |
+| IA | Asistente multi-proveedor, MCP en los dos sentidos y guía de inicio | ✅ Entregado |
 
 ## Preguntas frecuentes
 
@@ -113,9 +149,17 @@ las próximas versiones, con crédito para quien las propuso.
 
 - 💡 [Proponer una idea](../../issues/new)
 - 🐞 [Reportar un error](../../issues/new)
-- 📧 [datasquadoficial@gmail.com](mailto:datasquadoficial@gmail.com)
+- 📧 [datasquadoficial@gmail.com](mailto:datasquadoficial@gmail.com) para pruebas, alianzas o acceso al código.
 
 Lee la [guía para colaborar](CONTRIBUTING.md).
+
+### Colaboradores
+
+<a href="https://github.com/DataSquadOficial/Explorer/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=DataSquadOficial/Explorer" alt="Colaboradores">
+</a>
+
+<sub>Hecho con <a href="https://contrib.rocks">contrib.rocks</a>.</sub>
 
 ## Licencia
 
