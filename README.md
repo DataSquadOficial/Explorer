@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/logo.png" width="96" alt="DataSquad Explorer">
+<img src="docs/img/banner.jpg" width="100%" alt="DataSquad Explorer">
 
 # DataSquad Explorer
 
@@ -15,7 +15,8 @@ Selecciona un valor y al instante ves qué se relaciona y qué queda fuera, aun 
 
 [**Sitio web**](https://datasquad.pages.dev/explorer/) ·
 [**Descargar**](https://datasquad.pages.dev/suite/) ·
-[**Contacto**](mailto:datasquadoficial@gmail.com)
+[**Contacto**](mailto:datasquadoficial@gmail.com) ·
+[**English**](README.en.md)
 
 </div>
 
